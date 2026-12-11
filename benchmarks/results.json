@@ -1,0 +1,17 @@
+{
+  "concurrent_requests": 500,
+  "sequential": {
+    "throughput_rps": 1611.1,
+    "p50_ms": 0.617,
+    "p95_ms": 0.649,
+    "p99_ms": 0.683
+  },
+  "micro_batched": {
+    "throughput_rps": 11941.6,
+    "p50_ms": 11.651,
+    "p95_ms": 12.163,
+    "p99_ms": 12.249,
+    "avg_batch_size": 15.62
+  },
+  "peak_worker_memory_mb": 38.02
+}
